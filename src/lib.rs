@@ -23,8 +23,8 @@ mod color;
 mod color_channel;
 mod error;
 mod hsl;
-mod lab;
 mod hsv;
+mod lab;
 mod rgb;
 mod rgba;
 
